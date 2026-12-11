@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alarm-clock"
+version = "0.1.0"
+description = "Thread-safe, min-heap scheduled Python CLI alarm clock using only the standard library."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+alarm-clock = "alarm_clock.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
